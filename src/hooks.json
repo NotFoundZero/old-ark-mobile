@@ -1,0 +1,38 @@
+[
+  {
+    "label": "player_tick",
+    "address": 46130120,
+    "event": 1,
+    "original": "ldr x0, [x19, #0x1070]"
+  },
+  {
+    "label": "set_inventory",
+    "address": 43690404,
+    "event": 2,
+    "original": "str x1, [x0, #0x1070]"
+  },
+  {
+    "label": "inventory_ctor",
+    "address": 44337092,
+    "event": 3,
+    "original": "sub sp, sp, #0x40"
+  },
+  {
+    "label": "inventory_load",
+    "address": 44444888,
+    "event": 4,
+    "original": "b #0x768094c"
+  },
+  {
+    "label": "inventory_destroy",
+    "address": 44390424,
+    "event": 5,
+    "original": "sub sp, sp, #0x70"
+  },
+  {
+    "label": "active_tick",
+    "address": 44440332,
+    "event": 8,
+    "original": "str x19, [sp, #-0x20]!"
+  }
+]
